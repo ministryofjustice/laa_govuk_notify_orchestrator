@@ -64,8 +64,10 @@ fastapi==0.137.2
     # via
     #   -r requirements/source/requirements.in
     #   sentry-sdk
-filelock==3.20.3
-    # via virtualenv
+filelock==4.3.0
+    # via
+    #   python-discovery
+    #   virtualenv
 freezegun==1.5.1
     # via -r requirements/source/requirements.in
 gevent==24.10.1
@@ -132,6 +134,8 @@ python-dateutil==2.9.0.post0
     #   botocore
     #   celery
     #   freezegun
+python-discovery==1.6.1
+    # via virtualenv
 python-dotenv==1.2.2
     # via -r requirements/source/requirements.in
 pyyaml==6.0.3
@@ -179,7 +183,7 @@ vine==5.1.0
     #   amqp
     #   celery
     #   kombu
-virtualenv==20.36.1
+virtualenv==21.10.0
     # via pre-commit
 wcwidth==0.2.14
     # via prompt-toolkit
